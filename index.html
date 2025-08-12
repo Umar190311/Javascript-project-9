@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activity-1</title>
+</head>
+
+<body>
+    <h1 style="background-color: cadetblue;font-style: italic;">Ascending  & Descending Order:</h1>
+    <p style="background-color:antiquewhite;font-weight: bold;font-size: large;color: brown;">Click the button to arrange the numbers in ascending or descending order.</p>
+    <button onclick="ascending()" style="border: 3px solid brown;background-color: yellow;">Ascending Order</button>
+    <button onclick="descending()" style="border: 3px solid red;background-color: cyan;">Descending Order</button>
+    <p id="result_1" style="border: 4px solid chartreuse;background-color: black;color: white;"></p>
+    
+    <p style="background-color: aquamarine;font-size: large;font-weight: bold;color: red;">Multiplying every number in the list with 99:
+    </p>
+    <p id="product_multiply" style="border: 5px solid brown;background-color: antiquewhite;"></p>
+
+    <p style="background-color: red;font-size: large;font-weight: bold;">Press the button to evaluate the expression:<p>
+    <button onclick="myFunction_2()" style="border: 3px solid greenyellow;background-color: black;color:white;font-size: large;">Try it</button>
+    <p id="result_2" style="border: 5px solid blueviolet;color:crimson;font-size: large;background-color: beige;">
+    </p>
+    <script>
+        var points = [57, 5099, 8970, 6998, 8764, 3258, 7861, 6578,9999, 5699, 6999];
+        var x = [99,0,5897,67894,45362,578,9008,2341];
+            function myFunction(x) {
+                return x * 99;
+            }
+           var newarray = x.map(myFunction);
+                document.getElementById("product_multiply").innerHTML = newarray;
+        document.getElementById("result_1").innerHTML = points;
+        function ascending() {
+            points.sort(function (a, b) { return a - b });
+            document.getElementById("result_1").innerHTML = points;
+        }
+        function descending() {
+            points.sort(function (a, b) { return b - a });
+            document.getElementById("result_1").innerHTML = points;
+        }
+        function myFunction_2() {
+                var u = 79085;
+                var g = 19876;
+                var m = 56784;
+                var q = 499;
+                var i = eval("u + g") + "<br>";
+                var o = eval("10000 * 99") + "<br>";
+                var j = eval("g - u") + "<br>";
+                var k = eval("m * q") + "<br>";
+                var c = eval("o * j") + "<br>"
+                var ted = i + o + j + k + c;//concatenenates the string
+                document.getElementById("result_2").innerHTML = ted;
+            }
+
+
+
+           
+
+    </script>
+</body>
+
+</html>
